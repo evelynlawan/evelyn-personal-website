@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | Evelyn</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="about-page">
+
+    <!-- NAVIGATION BAR -->
+    <header class="header">
+
+        <a href="index.html" class="logo">EVE<span>.</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="biodata.html" class="active">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="video.html">Video</a>
+            <a href="comments.html">Your Comments</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ABOUT INTRODUCTION -->
+    <section class="about-intro">
+
+        <p class="welcome-text">GET TO KNOW ME</p>
+
+        <h1>About <span>Me</span></h1>
+
+        <p>
+            An introduction about myself, my background,
+            interests and educational journey.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT MENU -->
+    <section class="about-menu">
+
+        <a href="#personal" class="about-tile">
+            <span>01</span>
+            <h2>Personal Information</h2>
+            <p>Get to know a little more about me.</p>
+            <div class="tile-arrow">Explore ↗</div>
+        </a>
+
+        <a href="#education" class="about-tile">
+            <span>02</span>
+            <h2>Education</h2>
+            <p>A look back at my learning journey.</p>
+            <div class="tile-arrow">Explore ↗</div>
+        </a>
+
+        <a href="#interests" class="about-tile">
+            <span>03</span>
+            <h2>My Interests</h2>
+            <p>Things I enjoy doing in my free time.</p>
+            <div class="tile-arrow">Explore ↗</div>
+        </a>
+
+        <a href="#timetable" class="about-tile">
+            <span>04</span>
+            <h2>Weekly Timetable</h2>
+            <p>A glimpse into my university routine.</p>
+            <div class="tile-arrow">Explore ↗</div>
+        </a>
+
+    </section>
+
+
+    <!-- 01 PERSONAL INFORMATION -->
+    <section id="personal" class="about-section">
+
+        <div class="section-heading">
+            <p>01 — GETTING TO KNOW ME</p>
+            <h2>Personal <span>Information</span></h2>
+        </div>
+
+        <div class="personal-card">
+
+            <div class="personal-image">
+                <img src="BiodataProfilPic.JPG" alt="Evelyn's portrait">
+            </div>
+
+            <div class="personal-details">
+
+                <h3>Hello, nice to meet you!</h3>
+
+                <p class="personal-description">
+                    Here are a few details about myself.
+                </p>
+
+                <div class="info-row">
+                    <span>Full Name</span>
+                    <strong>Evelyn Anak Lawan</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Age</span>
+                    <strong>22 Years Old</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Hometown</span>
+                    <strong>Kota Padawan, Kuching, Sarawak</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Programme</span>
+                    <strong>Bachelor of Information Technology with Honours (Multimedia Technology)</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>University</span>
+                    <strong>Universiti Malaysia Sabah</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 02 EDUCATION -->
+    <section id="education" class="about-section education-section">
+
+        <div class="section-heading">
+            <p>02 — MY LEARNING JOURNEY</p>
+            <h2>My <span>Education Journey</span></h2>
+
+            <p class="section-description">
+                Every school has been part of my journey.
+                Click on each school to see its picture!
+            </p>
+        </div>
+
+        <div class="education-timeline">
+
+            <button type="button" class="education-card"
+                onclick="showSchool('Tabika Kemas Kampung Simpok', '2010', 'tabika.jpg')">
+
+                <span class="education-year">2010</span>
+                <h3>Tabika Kemas Kampung Simpok</h3>
+                <p>My early childhood education</p>
+                <span class="click-hint">View school photo ↗</span>
+
+            </button>
+
+
+            <button type="button" class="education-card"
+                onclick="showSchool('SK St Peter Kampung Simpok', '2011 – 2016', 'sk-st-peter.jpg')">
+
+                <span class="education-year">2011 – 2016</span>
+                <h3>SK St Peter Kampung Simpok</h3>
+                <p>My primary school journey</p>
+                <span class="click-hint">View school photo ↗</span>
+
+            </button>
+
+
+            <button type="button" class="education-card"
+                onclick="showSchool('SMK Tun Abdul Razak', '2017 – 2022', 'smk-tun-abdul-razak.jpg')">
+
+                <span class="education-year">2017 – 2022</span>
+                <h3>SMK Tun Abdul Razak</h3>
+                <p>My secondary school journey</p>
+                <span class="click-hint">View school photo ↗</span>
+
+            </button>
+
+
+            <button type="button" class="education-card"
+                onclick="showSchool('SMK Tun Abdul Razak', '2022 – 2024', 'smk-tun-abdul-razak.jpg')">
+
+                <span class="education-year">2022 – 2024</span>
+                <h3>SMK Tun Abdul Razak</h3>
+                <p>My pre-university journey</p>
+                <span class="click-hint">View school photo ↗</span>
+
+            </button>
+
+
+            <button type="button" class="education-card"
+                onclick="showSchool('Universiti Malaysia Sabah (UMSKAL)', 'Present', 'umskal.jpg')">
+
+                <span class="education-year">Present</span>
+                <h3>Universiti Malaysia Sabah (UMSKAL)</h3>
+                <p>Bachelor of Information Technology</p>
+                <span class="click-hint">View school photo ↗</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCHOOL PHOTO POPUP -->
+    <div class="school-modal" id="schoolModal">
+
+        <div class="school-modal-content">
+
+            <button type="button" class="close-modal"
+                onclick="closeSchool()">×</button>
+
+            <img id="schoolImage" src="" alt="School photo">
+
+            <h3 id="schoolName"></h3>
+
+            <p id="schoolYear"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- 03 MY INTERESTS -->
+    <section id="interests" class="about-section">
+
+        <div class="section-heading">
+            <p>03 — THINGS I ENJOY</p>
+            <h2>My <span>Interests</span></h2>
+
+            <p class="section-description">
+                A few things that make me happy and inspire me.
+                Hover over each picture to explore!
+            </p>
+        </div>
+
+
+        <div class="interest-grid">
+
+            <!-- FOOD HUNTING -->
+            <div class="interest-card">
+
+                <img src="food.jpg" alt="Food Hunting">
+
+                <div class="interest-overlay">
+                    <h3>Food Hunting</h3>
+                    <p>
+                        I enjoy discovering different food,
+                        exploring new places to eat and
+                        trying delicious dishes.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- TRAVELLING -->
+            <div class="interest-card">
+
+                <img src="travel.jpg" alt="Travelling">
+
+                <div class="interest-overlay">
+                    <h3>Travelling</h3>
+                    <p>
+                        I love exploring new places,
+                        experiencing different environments
+                        and creating memorable moments.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- NATURE -->
+            <div class="interest-card">
+
+                <img src="nature.jpg" alt="Connecting with Nature">
+
+                <div class="interest-overlay">
+                    <h3>Connecting with Nature</h3>
+                    <p>
+                        Spending time in nature allows me
+                        to relax, appreciate my surroundings
+                        and enjoy peaceful moments.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 04 WEEKLY TIMETABLE -->
+    <section id="timetable" class="about-section">
+
+        <div class="section-heading">
+            <p>04 — MY UNIVERSITY ROUTINE</p>
+            <h2>Weekly <span>Timetable</span></h2>
+        </div>
+
+        <div class="timetable-container">
+
+            <table class="about-timetable">
+
+                <thead>
+                    <tr>
+                        <th>Day / Time</th>
+                        <th>08:00 – 10:00</th>
+                        <th>10:00 – 12:00</th>
+                        <th>12:00 – 02:00</th>
+                        <th>02:00 – 04:00</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th>Monday</th>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>BREAK</td>
+                        <td>-</td>
+                    </tr>
+
+                    <tr>
+                        <th>Tuesday</th>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>BREAK</td>
+                        <td>-</td>
+                    </tr>
+
+                    <tr>
+                        <th>Wednesday</th>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>BREAK</td>
+                        <td>-</td>
+                    </tr>
+
+                    <tr>
+                        <th>Thursday</th>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>BREAK</td>
+                        <td>-</td>
+                    </tr>
+
+                    <tr>
+                        <th>Friday</th>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>BREAK</td>
+                        <td>-</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- BACK TO TOP -->
+    <div class="back-top">
+        <a href="#">↑ Back to Top</a>
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>© 2026 Evelyn. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function showSchool(name, year, image) {
+
+            document.getElementById("schoolName").textContent = name;
+
+            document.getElementById("schoolYear").textContent = year;
+
+            document.getElementById("schoolImage").src = image;
+
+            document.getElementById("schoolModal").style.display = "flex";
+
+        }
+
+
+        function closeSchool() {
+
+            document.getElementById("schoolModal").style.display = "none";
+
+        }
+
+
+        // Close popup when clicking outside the image
+        document.getElementById("schoolModal").addEventListener("click", function(event) {
+
+            if (event.target === this) {
+
+                closeSchool();
+
+            }
+
+        });
+
+
+        // Close popup using ESC key
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+
+                closeSchool();
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

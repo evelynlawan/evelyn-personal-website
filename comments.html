@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Comments | Evelyn</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <a href="index.html" class="logo">Evelyn.</a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="biodata.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="video.html">Video</a>
+            <a href="comments.html" class="active">Your Comments</a>
+        </nav>
+    </header>
+
+    <!-- Comments Section -->
+    <main class="comments-page">
+
+        <div class="comments-heading">
+            <h1>Your Comments</h1>
+            <p>Feel free to leave a comment and share your thoughts!</p>
+        </div>
+
+        <!-- Comment Form -->
+        <section class="comment-form-container">
+
+            <h2>Leave a Comment</h2>
+
+            <form id="commentForm">
+
+                <div class="form-group">
+                    <label for="visitorName">Full Name</label>
+                    <input
+                        type="text"
+                        id="visitorName"
+                        placeholder="Enter your full name"
+                        maxlength="80"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="visitorEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="visitorEmail"
+                        placeholder="Enter your email address"
+                        maxlength="120"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="visitorComment">Your Comment</label>
+                    <textarea
+                        id="visitorComment"
+                        placeholder="Write your comment here..."
+                        maxlength="1000"
+                        rows="5"
+                        required></textarea>
+                </div>
+
+                <p class="privacy-note">
+                    Your name will be partially hidden when displayed publicly.
+                    Your full name and email will not be shown on this website.
+                </p>
+
+                <button type="submit" id="submitComment">
+                    Post Comment
+                </button>
+
+            </form>
+
+            <!-- Status messages: only shown when needed -->
+            <p id="firebaseStatus" class="firebase-status"></p>
+
+        </section>
+
+        <!-- Public Comments -->
+        <section class="public-comments">
+
+            <h2>Visitor Comments</h2>
+
+            <p class="comments-description">
+                See what other visitors have shared.
+            </p>
+
+            <div id="commentsList">
+
+                <p class="loading-message">
+                    Loading comments...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Evelyn. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script type="module" src="comments.js"></script>
+
+</body>
+</html>

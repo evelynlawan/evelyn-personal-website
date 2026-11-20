@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evelyn | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portfolio-page">
+
+    <header class="header">
+        <a href="index.html" class="logo">EVE<span>.</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="biodata.html">About</a>
+            <a href="portfolio.html" class="active">Portfolio</a>
+            <a href="video.html">Video</a>
+            <a href="comments.html">Your Comments</a>
+        </nav>
+    </header>
+
+    <main class="portfolio-container">
+        <p class="welcome-text">MY CREATIVE JOURNEY</p>
+        <h1>My <span>Portfolio</span></h1>
+        <p class="portfolio-intro">
+            A collection of projects and creative works
+            I have completed throughout my studies.
+        </p>
+
+        <h2>Individual Assignments</h2>
+
+        <div class="project-grid">
+            <div class="project-card" onclick="openProject('bird')">
+                <img src="ar-bird.jpg" alt="AR Bird Project">
+                <div class="project-info">
+                    <p>INDIVIDUAL ASSIGNMENT</p>
+                    <h3>AR Bird Project</h3>
+                    <span>View Project ↗</span>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openProject('adaptive')">
+                <img src="adaptivemind.jpg" alt="AdaptiveMind Project">
+                <div class="project-info">
+                    <p>INDIVIDUAL ASSIGNMENT</p>
+                    <h3>AdaptiveMind</h3>
+                    <span>View Project ↗</span>
+                </div>
+            </div>
+        </div>
+
+        <h2>Group Assignments</h2>
+
+        <div class="project-grid">
+            <div class="project-card" onclick="openProject('group1')">
+                <img src="group-project-1.jpg" alt="Group Project 1">
+                <div class="project-info">
+                    <p>GROUP ASSIGNMENT</p>
+                    <h3>Group Project 01</h3>
+                    <span>View Project ↗</span>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openProject('group2')">
+                <img src="group-project-2.jpg" alt="Group Project 2">
+                <div class="project-info">
+                    <p>GROUP ASSIGNMENT</p>
+                    <h3>Group Project 02</h3>
+                    <span>View Project ↗</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PROJECT POPUP -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+
+            <button class="modal-close" onclick="closeProject()">×</button>
+
+            <div id="projectDetails"></div>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 Evelyn. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const projects = {
+
+            bird: `
+                <p class="modal-category">INDIVIDUAL ASSIGNMENT</p>
+                <h2>AR Bird Project</h2>
+                <p>A 3D bird model developed using Blender and
+                displayed through Augmented Reality (AR).</p>
+
+                <h3>Project Gallery</h3>
+                <img src="ar-bird.jpg" class="modal-image"
+                     alt="AR Bird">
+
+                <h3>Project Video</h3>
+                <video controls class="modal-video">
+                    <source src="bird-demo.mp4" type="video/mp4">
+                </video>
+
+                <h3>Presentation Slides</h3>
+                <img src="bird-slide-1.jpg" class="modal-image"
+                     alt="Bird presentation slide">
+
+                <h3>Coding</h3>
+                <pre><code>// Add your AR Bird project code here</code></pre>
+            `,
+
+            adaptive: `
+                <p class="modal-category">INDIVIDUAL ASSIGNMENT</p>
+                <h2>AdaptiveMind</h2>
+                <p>An AI-powered emotional wellness platform
+                designed to support students.</p>
+
+                <h3>Project Gallery</h3>
+                <img src="adaptivemind.jpg" class="modal-image"
+                     alt="AdaptiveMind">
+
+                <h3>Project Video</h3>
+                <video controls class="modal-video">
+                    <source src="adaptive-demo.mp4" type="video/mp4">
+                </video>
+
+                <h3>Presentation Slides</h3>
+                <img src="adaptive-slide-1.jpg" class="modal-image"
+                     alt="AdaptiveMind presentation">
+
+                <h3>Coding</h3>
+                <pre><code>// Add your AdaptiveMind code here</code></pre>
+            `,
+
+            group1: `
+                <p class="modal-category">GROUP ASSIGNMENT</p>
+                <h2>Group Project 01</h2>
+                <p>Project description will be added here.</p>
+
+                <h3>Project Gallery</h3>
+                <img src="group-project-1.jpg" class="modal-image"
+                     alt="Group project">
+
+                <h3>Project Video</h3>
+                <p>Video will be added here.</p>
+
+                <h3>Presentation Slides</h3>
+                <p>Slides will be added here.</p>
+            `,
+
+            group2: `
+                <p class="modal-category">GROUP ASSIGNMENT</p>
+                <h2>Group Project 02</h2>
+                <p>Project description will be added here.</p>
+
+                <h3>Project Gallery</h3>
+                <img src="group-project-2.jpg" class="modal-image"
+                     alt="Group project">
+
+                <h3>Project Video</h3>
+                <p>Video will be added here.</p>
+
+                <h3>Presentation Slides</h3>
+                <p>Slides will be added here.</p>
+            `
+        };
+
+        function openProject(projectName) {
+            document.getElementById("projectDetails").innerHTML =
+                projects[projectName];
+
+            document.getElementById("projectModal").style.display = "flex";
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeProject() {
+            document.getElementById("projectModal").style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+
+        document.getElementById("projectModal").addEventListener(
+            "click", function(event) {
+                if (event.target === this) {
+                    closeProject();
+                }
+            }
+        );
+
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "Escape") {
+                closeProject();
+            }
+        });
+    </script>
+
+</body>
+</html>
