@@ -248,10 +248,10 @@ a {
 
 
 /* =========================================
-   4. ABOUT PAGE
+   4. MY BIODATA  PAGE
 ========================================= */
 
-.about-page {
+.biodata-page {
     display: block;
     min-height: 100vh;
 }
@@ -259,25 +259,25 @@ a {
 
 /* ABOUT INTRO */
 
-.about-intro {
+.biodata-intro {
     text-align: center;
     padding: 75px 20px 45px;
 }
 
-.about-intro .welcome-text {
+.biodata-intro .welcome-text {
     margin-bottom: 15px;
 }
 
-.about-intro h1 {
+.biodata-intro h1 {
     font-size: clamp(38px, 6vw, 55px);
     margin-bottom: 15px;
 }
 
-.about-intro h1 span {
+.biodata-intro h1 span {
     color: var(--pink);
 }
 
-.about-intro > p:last-child {
+.biodata-intro > p:last-child {
     color: var(--pink-light);
     line-height: 1.8;
 }
@@ -285,7 +285,7 @@ a {
 
 /* ABOUT MENU */
 
-.about-menu {
+.biodata-menu {
     width: 85%;
     max-width: 1050px;
     margin: 20px auto 65px;
@@ -294,7 +294,7 @@ a {
     gap: 15px;
 }
 
-.about-tile {
+.biodata-tile {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -307,29 +307,29 @@ a {
     transition: 0.3s ease;
 }
 
-.about-tile:hover {
+.biodata-tile:hover {
     background: var(--pink);
     color: var(--purple-dark);
     transform: translateY(-5px);
 }
 
-.about-tile > span {
+.biodata-tile > span {
     color: var(--pink);
     font-size: 13px;
     font-weight: 700;
     margin-bottom: 15px;
 }
 
-.about-tile:hover > span {
+.biodata-tile:hover > span {
     color: var(--purple-dark);
 }
 
-.about-tile h2 {
+.biodata-tile h2 {
     font-size: 17px;
     margin-bottom: 10px;
 }
 
-.about-tile p {
+.biodata-tile p {
     font-size: 12px;
     line-height: 1.7;
 }
@@ -343,7 +343,7 @@ a {
 
 /* GENERAL ABOUT SECTIONS */
 
-.about-section {
+.biodata-section {
     width: 85%;
     max-width: 1100px;
     margin: 0 auto;
@@ -697,42 +697,78 @@ a {
 /* =========================================
    9. WEEKLY TIMETABLE
 ========================================= */
+/* WEEKLY TIMETABLE */
 
-.timetable-container {
+.timetable-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.timetable-section h2 {
+    color: #EBAAC7;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.timetable-subtitle {
+    color: white;
+    margin-bottom: 30px;
+}
+
+.timetable-wrapper {
     width: 100%;
     overflow-x: auto;
-    border-radius: 15px;
 }
 
-.about-timetable {
+.timetable {
     width: 100%;
-    min-width: 650px;
+    min-width: 750px;
     border-collapse: collapse;
-    background: rgba(255,255,255,0.05);
-    border-radius: 15px;
-    overflow: hidden;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    table-layout: fixed;
 }
 
-.about-timetable th {
-    background: var(--pink);
-    color: var(--purple-dark);
-    padding: 17px 12px;
-    font-size: 13px;
-}
-
-.about-timetable td {
-    padding: 17px 12px;
+.timetable th,
+.timetable td {
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 12px 8px;
     text-align: center;
+    vertical-align: middle;
     font-size: 13px;
-    color: var(--pink-light);
-    border: 1px solid rgba(255,255,255,0.08);
 }
 
-.about-timetable tbody tr:hover td {
-    background: rgba(235,170,199,0.08);
+.timetable thead th {
+    background: rgba(235, 170, 199, 0.25);
+    color: #ffffff;
+    font-weight: bold;
 }
 
+.timetable tbody th {
+    background: rgba(235, 170, 199, 0.15);
+    color: #EBAAC7;
+    width: 100px;
+}
 
+.timetable .class-cell {
+    background: rgba(235, 170, 199, 0.18);
+    color: white;
+    line-height: 1.6;
+}
+
+.timetable .class-cell strong {
+    color: #EBAAC7;
+}
+
+@media (max-width: 650px) {
+    .timetable-section {
+        padding: 35px 5%;
+    }
+
+    .timetable-section h2 {
+        font-size: 24px;
+    }
+}
 /* =========================================
    10. BACK TO TOP
 ========================================= */
@@ -932,6 +968,7 @@ a {
 }
 
 
+
 /* =====================================
    PORTFOLIO PAGE
 ===================================== */
@@ -1046,6 +1083,7 @@ a {
     font-weight: 500;
 }
 
+
 /* =====================================
    PROJECT POPUP
 ===================================== */
@@ -1122,7 +1160,57 @@ a {
     color: #e2d7ed;
 }
 
-/* POPUP IMAGES AND VIDEO */
+
+/* =====================================
+   RENDER IMAGE GALLERY
+===================================== */
+
+.render-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin: 20px 0 30px;
+}
+
+.render-figure {
+    margin: 0;
+    min-width: 0;
+    text-align: center;
+}
+
+.render-figure img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 10px;
+    display: block;
+    margin: 0;
+}
+
+.render-figure figcaption {
+    color: #d8cce5;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+.render-figure figcaption strong {
+    display: block;
+    color: var(--pink, #EBAAC7);
+    margin-bottom: 5px;
+}
+
+.render-figure figcaption p {
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* =====================================
+   POPUP IMAGES AND VIDEO
+===================================== */
 
 .modal-image,
 .modal-video {
@@ -1147,6 +1235,7 @@ a {
     font-size: 13px;
     line-height: 1.6;
 }
+
 
 /* =====================================
    RESPONSIVE DESIGN
@@ -1173,7 +1262,12 @@ a {
     .modal-content {
         padding: 25px;
     }
+
+    .render-figure img {
+        height: 190px;
+    }
 }
+
 
 @media (max-width: 520px) {
 
@@ -1196,6 +1290,18 @@ a {
     .modal-content h2 {
         font-size: 26px;
     }
+
+    /* RENDER GALLERY ON SMALL SCREENS */
+
+    .render-gallery {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .render-figure img {
+        height: 220px;
+    }
+
 }
 
 
@@ -1243,7 +1349,8 @@ a {
 
 .video-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: minmax(0, 650px);
+    justify-content: center;
     gap: 25px;
     text-align: left;
 }
@@ -1284,6 +1391,13 @@ a {
     color: #d8cce5;
     font-size: 14px;
     line-height: 1.6;
+}
+
+.video-card iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    display: block;
 }
 
 /* RESPONSIVE */
