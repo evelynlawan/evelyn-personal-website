@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -41,29 +42,48 @@
         </p>
 
 
-        <!-- INDIVIDUAL ASSIGNMENT -->
-        <h2>Individual Assignments</h2>
-
+        <!-- INDIVIDUAL ASSIGNMENTS -->
         <div class="project-grid">
 
-            <!-- 3D ANIMATION PROJECT CARD -->
+            <!-- PROJECT 1: AMONG US -->
             <div class="project-card" onclick="openProject('animation')">
 
                 <img
                     src="AnimationIndv/ModelPerspective.png"
-                    alt="3D Animation Project">
+                    alt="A 3D Bidayuh-Inspired Crewmate Character Design">
 
                 <div class="project-info">
 
                     <p>INDIVIDUAL ASSIGNMENT</p>
 
-                    <h3>3D Animation</h3>
+                    <h3>A 3D Bidayuh-Inspired Crewmate Character Design</h3>
 
                     <span>View Project ↗</span>
 
                 </div>
 
             </div>
+
+
+            <!-- PROJECT 2: FLOATING UI -->
+            <div class="project-card" onclick="openProject('floatingUI')">
+
+                <img
+                    src="Floating UI Animation/FloatingUI.png"
+                    alt="Floating UI Animation">
+
+                <div class="project-info">
+
+                    <p>INDIVIDUAL ASSIGNMENT</p>
+
+                    <h3>Floating UI Animation</h3>
+
+                    <span>View Project ↗</span>
+
+                </div>
+
+            </div>
+
 
         </div>
 
@@ -98,13 +118,15 @@
         // PROJECT DETAILS
         const projects = {
 
+
+            // PROJECT 1: AMONG US 3D ANIMATION
             animation: `
 
                 <p class="modal-category">
                     INDIVIDUAL ASSIGNMENT
                 </p>
 
-                <h2>3D Animation</h2>
+                <h2>A 3D Bidayuh-Inspired Crewmate Character Design</h2>
 
                 <p>
                     A 3D modelling and animation project
@@ -113,7 +135,7 @@
 
 
                 <!-- RENDER IMAGES -->
-                <h3>Render Images</h3>
+                <h3>Images</h3>
 
                 <div class="render-gallery">
 
@@ -125,8 +147,8 @@
                             alt="Object 2 Perspective">
 
                         <figcaption>
-                            <strong>Object 2 – Perspective View</strong>
-                            <p>Perspective view of the 3D model.</p>
+                            <strong>Object 1</strong>
+                            <p>Perspective view of the 3D model headpiece.</p>
                         </figcaption>
 
                     </figure>
@@ -136,12 +158,12 @@
 
                         <img
                             src="AnimationIndv/Obj1Perspective.png"
-                            class="modal-image"
+                            class="modal"
                             alt="Object 1 Perspective">
 
                         <figcaption>
-                            <strong>Object 1 – Perspective View</strong>
-                            <p>Perspective view of the first 3D model.</p>
+                            <strong>Object 2</strong>
+                            <p>Perspective view of the 3D model Taring Necklace.</p>
                         </figcaption>
 
                     </figure>
@@ -179,34 +201,85 @@
                 </div>
 
 
-                <!-- PROJECT REPORT -->
-                <h3>Project Report</h3>
+                <!-- PROJECT VIDEO -->
+                <h3>Video</h3>
+
+                <video class="modal-video" controls>
+
+                    <source
+                        src="AnimationIndv/AmongUsAnimation.mp4"
+                        type="video/mp4">
+
+                    Your browser does not support the video tag.
+
+                </video>
+
+            `,
+
+
+            // PROJECT 2: FLOATING UI ANIMATION
+            floatingUI: `
+
+                <p class="modal-category">
+                    INDIVIDUAL ASSIGNMENT
+                </p>
+
+                <h2>Floating UI Animation</h2>
 
                 <p>
-                    <a
-                        href="portfolio/3d-animation/report/animation-report.pdf"
-                        target="_blank"
-                        rel="noopener">
-
-                        View Project Report (PDF) ↗
-
-                    </a>
+                    A floating user interface animation project
+                    created as part of my Video Production coursework.
                 </p>
 
 
-                <!-- BLENDER PROJECT FILE -->
-                <h3>Blender Project File</h3>
+                <!-- RENDER IMAGES -->
+                <h3>Images</h3>
 
-                <p>
-                    <a
-                        href="portfolio/3d-animation/files/animation-project.blend"
-                        download>
+                <div class="render-gallery">
 
-                        Download Blender Project (.blend) ↓
+                    <figure class="render-figure">
 
-                    </a>
-                </p>
+                        <img
+                            src="Floating UI Animation/FloatingUI.png"
+                            class="modal-image"
+                            alt="Floating UI Animation">
 
+                        <figcaption>
+                            <strong>Floating UI Design</strong>
+                            <p>Video Output.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="render-figure">
+
+                        <img
+                            src="Floating UI Animation/Process.png"
+                            class="modal-image"
+                            alt="Floating UI Animation">
+
+                        <figcaption>
+                            <strong>After Effects workspace</strong>
+                            <p></p>
+                        </figcaption>
+
+                    </figure>
+
+
+                </div>
+
+                <!-- PROJECT VIDEO -->
+                 <h3>Video</h3>
+
+                <video class="UI-video" controls>
+
+                    <source
+                        src="Floating UI Animation/Floating UI Animation.mp4"
+                        type="video/mp4">
+
+                    Your browser does not support the video tag.
+
+                </video>
             `
 
         };
