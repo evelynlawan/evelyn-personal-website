@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -64,14 +63,14 @@
         <a href="#interests" class="biodata-tile">
             <span>03</span>
             <h2>My Interests</h2>
-            <p>Things I enjoy doing in my free time.</p>
+            <p>Things I enjoy doing.</p>
             <div class="tile-arrow">Explore ↗</div>
         </a>
 
         <a href="#timetable" class="biodata-tile">
             <span>04</span>
             <h2>Weekly Timetable</h2>
-            <p>A glimpse into my university routine.</p>
+            <p>A glimpse into my university class schedule.</p>
             <div class="tile-arrow">Explore ↗</div>
         </a>
 
@@ -136,95 +135,83 @@
     <section id="education" class="biodata-section education-section">
 
         <div class="section-heading">
+
             <p>02 — MY LEARNING JOURNEY</p>
+
             <h2>My <span>Education Journey</span></h2>
 
             <p class="section-description">
-                Every school has been part of my journey.
-                Click on each school to see its picture!
+                Every school has been part of my learning journey
+                and has shaped who I am today.
             </p>
+
         </div>
+
 
         <div class="education-timeline">
 
-            <button type="button" class="education-card"
-                onclick="showSchool('Tabika Kemas Kampung Simpok', '2009', 'tabika.jpg')">
+            <div class="education-card">
 
                 <span class="education-year">2009</span>
+
                 <h3>Tabika Kemas Kampung Simpok</h3>
+
                 <p>My early childhood education</p>
-                <span class="click-hint">View school photo ↗</span>
 
-            </button>
+            </div>
 
 
-            <button type="button" class="education-card"
-                onclick="showSchool('SK St Peter Kampung Simpok', '2010 – 2016', 'sk-st-peter.jpg')">
+            <div class="education-card">
 
                 <span class="education-year">2010 – 2016</span>
+
                 <h3>SK St Peter Kampung Simpok</h3>
+
                 <p>My primary school journey</p>
-                <span class="click-hint">View school photo ↗</span>
 
-            </button>
+            </div>
 
 
-            <button type="button" class="education-card"
-                onclick="showSchool('SMK Tun Abdul Razak', '2017 – 2024', 'smk-tun-abdul-razak.jpg')">
+            <div class="education-card">
 
                 <span class="education-year">2017 – 2024</span>
+
                 <h3>SMK Tun Abdul Razak</h3>
+
                 <p>My secondary school and pre-university journey</p>
-                <span class="click-hint">View school photo ↗</span>
 
-            </button>
+            </div>
 
 
-            <button type="button" class="education-card"
-                onclick="showSchool('Universiti Malaysia Sabah (UMSKAL)', 'Present', 'umskal.jpg')">
+            <div class="education-card">
 
                 <span class="education-year">Present</span>
-                <h3>Universiti Malaysia Sabah (UMSKAL)</h3>
-                <p>Bachelor of Information Technology</p>
-                <span class="click-hint">View school photo ↗</span>
 
-            </button>
+                <h3>Universiti Malaysia Sabah (UMSKAL)</h3>
+
+                <p>Bachelor of Information Technology</p>
+
+            </div>
 
         </div>
 
     </section>
 
 
-    <!-- SCHOOL PHOTO POPUP -->
-    <div class="school-modal" id="schoolModal">
-
-        <div class="school-modal-content">
-
-            <button type="button" class="close-modal"
-                onclick="closeSchool()">×</button>
-
-            <img id="schoolImage" src="" alt="School photo">
-
-            <h3 id="schoolName"></h3>
-
-            <p id="schoolYear"></p>
-
-        </div>
-
-    </div>
-
-
     <!-- 03 MY INTERESTS -->
     <section id="interests" class="biodata-section">
 
         <div class="section-heading">
+
             <p>03 — THINGS I ENJOY</p>
+
             <h2>My <span>Interests</span></h2>
 
             <p class="section-description">
                 A few things that make me happy and inspire me.
                 Hover over each picture to explore!
             </p>
+
         </div>
 
 
@@ -236,12 +223,15 @@
                 <img src="food.png" alt="Food Hunting">
 
                 <div class="interest-overlay">
+
                     <h3>Food Hunting</h3>
+
                     <p>
                         I enjoy discovering different food,
                         exploring new places to eat and
                         trying delicious dishes.
                     </p>
+
                 </div>
 
             </div>
@@ -253,12 +243,15 @@
                 <img src="travel.png" alt="Travelling">
 
                 <div class="interest-overlay">
+
                     <h3>Travelling</h3>
+
                     <p>
                         I love exploring new places,
                         experiencing different environments
                         and creating memorable moments.
                     </p>
+
                 </div>
 
             </div>
@@ -270,12 +263,15 @@
                 <img src="nature.png" alt="Connecting with Nature">
 
                 <div class="interest-overlay">
+
                     <h3>Connecting with Nature</h3>
+
                     <p>
                         Spending time in nature allows me
                         to relax, appreciate my surroundings
                         and enjoy peaceful moments.
                     </p>
+
                 </div>
 
             </div>
@@ -283,114 +279,155 @@
         </div>
 
     </section>
-    
-<!-- 04 WEEKLY TIMETABLE -->
-<section id="timetable" class="timetable-section">
 
-    <div class="section-heading">
-        <p>04 — MY UNIVERSITY ROUTINE</p>
-        <h2>Weekly <span>Timetable</span></h2>
-        <p class="timetable-subtitle">
-            My weekly class and laboratory schedule.
-        </p>
-    </div>
 
-    <div class="timetable-wrapper">
+    <!-- 04 WEEKLY TIMETABLE -->
+    <section id="timetable" class="timetable-section">
 
-        <table class="timetable">
+        <div class="section-heading">
 
-            <thead>
-                <tr>
-                    <th>Day / Time</th>
-                    <th>08:00 – 09:00</th>
-                    <th>09:00 – 10:00</th>
-                    <th>10:00 – 11:00</th>
-                    <th>11:00 – 12:00</th>
-                    <th>12:00 – 13:00</th>
-                    <th>13:00 – 14:00</th>
-                    <th>14:00 – 15:00</th>
-                    <th>15:00 – 16:00</th>
-                    <th>16:00 – 17:00</th>
-                </tr>
-            </thead>
+            <p>04 — MY UNIVERSITY ROUTINE</p>
 
-            <tbody>
+            <h2>Weekly <span>Timetable</span></h2>
 
-                <tr>
-                    <th>Monday</th>
-                    <td colspan="3" class="class-cell">
-                        <strong>IM22503</strong><br>
-                        Web Programming
-                    </td>
-                    <td colspan="3"></td>
-                    <td colspan="3" class="class-cell">
-                        <strong>Lab</strong><br>
-                        Web Programming
-                    </td>
-                </tr>
+            <p class="timetable-subtitle">
+                My weekly class and laboratory schedule.
+            </p>
 
-                <tr>
-                    <th>Tuesday</th>
-                    <td></td>
-                    <td colspan="2" class="class-cell">
-                        <strong>Lab</strong><br>
-                        Augmented Reality
-                    </td>
-                    <td colspan="6"></td>
-                </tr>
+        </div>
 
-                <!-- WEDNESDAY -->
-                <tr>
-                    <th>Wednesday</th>
-                    <td colspan="3" class="class-cell">
-                        <strong>IM32303</strong><br>
-                        Computer Graphic
-                    </td>
-                    <td colspan="6"></td>
-                </tr>
 
-                <!-- THURSDAY -->
-                <tr>
-                    <th>Thursday</th>
-                    <td></td>
-                    <td colspan="2" class="class-cell">
-                        <strong>Lab</strong><br>
-                        Computer Graphic
-                    </td>
-                    <td colspan="3"></td>
-                    <td colspan="3" class="class-cell">
-                        <strong>IT32603</strong><br>
-                        Augmented Reality
-                    </td>
-                </tr>
+        <div class="timetable-wrapper">
 
-                <!-- FRIDAY -->
-                <tr>
-                    <th>Friday</th>
-                    <td colspan="3" class="class-cell">
-                        <strong>IP00903</strong><br>
-                        Accounting Principles
-                    </td>
-                    <td colspan="3"></td>
-                    <td colspan="3" class="class-cell">
-                        <strong>IT32503</strong><br>
-                        Cyber Security
-                    </td>
-                </tr>
+            <table class="timetable">
 
-            </tbody>
+                <thead>
 
-        </table>
+                    <tr>
+                        <th>Day / Time</th>
+                        <th>08:00 – 09:00</th>
+                        <th>09:00 – 10:00</th>
+                        <th>10:00 – 11:00</th>
+                        <th>11:00 – 12:00</th>
+                        <th>12:00 – 13:00</th>
+                        <th>13:00 – 14:00</th>
+                        <th>14:00 – 15:00</th>
+                        <th>15:00 – 16:00</th>
+                        <th>16:00 – 17:00</th>
+                    </tr>
 
-    </div>
+                </thead>
 
-</section>
 
+                <tbody>
+
+                    <!-- MONDAY -->
+                    <tr>
+
+                        <th>Monday</th>
+
+                        <td colspan="2" class="class-cell">
+                            <strong>IM22503</strong><br>
+                            Web Programming
+                        </td>
+
+                        <td colspan="4"></td>
+
+                        <td colspan="3" class="class-cell">
+                            <strong>Lab</strong><br>
+                            Web Programming
+                        </td>
+
+                    </tr>
+
+
+                    <!-- TUESDAY -->
+                    <tr>
+
+                        <th>Tuesday</th>
+
+                        <td></td>
+
+                        <td colspan="2" class="class-cell">
+                            <strong>Lab</strong><br>
+                            Augmented Reality
+                        </td>
+
+                        <td colspan="6"></td>
+
+                    </tr>
+
+
+                    <!-- WEDNESDAY -->
+                    <tr>
+
+                        <th>Wednesday</th>
+
+                        <td colspan="2" class="class-cell">
+                            <strong>IM32303</strong><br>
+                            Computer Graphic
+                        </td>
+
+                        <td colspan="7"></td>
+
+                    </tr>
+
+
+                    <!-- THURSDAY -->
+                    <tr>
+
+                        <th>Thursday</th>
+
+                        <td></td>
+
+                        <td colspan="2" class="class-cell">
+                            <strong>Lab</strong><br>
+                            Computer Graphic
+                        </td>
+
+                        <td colspan="3"></td>
+
+                        <td colspan="3" class="class-cell">
+                            <strong>IT32603</strong><br>
+                            Augmented Reality
+                        </td>
+
+                    </tr>
+
+
+                    <!-- FRIDAY -->
+                    <tr>
+
+                        <th>Friday</th>
+
+                        <td colspan="2" class="class-cell">
+                            <strong>IP00903</strong><br>
+                            Accounting Principles
+                        </td>
+
+                        <td colspan="4"></td>
+
+                        <td colspan="3" class="class-cell">
+                            <strong>IT32503</strong><br>
+                            Cyber Security
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
 
 
     <!-- BACK TO TOP -->
     <div class="back-top">
+
         <a href="#">↑ Back to Top</a>
+
     </div>
 
 
@@ -402,55 +439,6 @@
     </footer>
 
 
-    <!-- JAVASCRIPT -->
-    <script>
-
-        // Display school photo popup
-        function showSchool(name, year, image) {
-
-            document.getElementById("schoolName").textContent = name;
-
-            document.getElementById("schoolYear").textContent = year;
-
-            document.getElementById("schoolImage").src = image;
-
-            document.getElementById("schoolModal").style.display = "flex";
-
-        }
-
-
-        // Close school photo popup
-        function closeSchool() {
-
-            document.getElementById("schoolModal").style.display = "none";
-
-        }
-
-
-        // Close popup when clicking outside the content
-        document.getElementById("schoolModal").addEventListener("click", function(event) {
-
-            if (event.target === this) {
-
-                closeSchool();
-
-            }
-
-        });
-
-
-        // Close popup using ESC key
-        document.addEventListener("keydown", function(event) {
-
-            if (event.key === "Escape") {
-
-                closeSchool();
-
-            }
-
-        });
-
-    </script>
-
 </body>
+
 </html>
