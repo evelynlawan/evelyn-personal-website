@@ -189,28 +189,34 @@ a {
 
 .home-image {
     position: relative;
-    width: 350px;
-    height: 350px;
-    min-width: 280px;
+    width: 480px;
+    height: 480px;
+    min-width: 400px;
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow: visible;
 }
 
 .home-image img {
     position: relative;
     z-index: 2;
-    width: 85%;
-    height: 85%;
+    width: 180%;
+    height: 180%;
+    max-width: none;
     object-fit: contain;
+    transform: translateY(-100px) scale(1.15);
 }
+
+/* ORGANIC PINK SHAPE */
 
 .image-decoration {
     position: absolute;
-    width: 290px;
-    height: 290px;
+    width: 350px;
+    height: 350px;
     background: var(--pink);
-    border-radius: 50%;
+    border-radius: 42% 58% 63% 37% / 45% 38% 62% 55%;
+    transform: rotate(-10deg);
     opacity: 0.9;
     z-index: 1;
 }
@@ -248,7 +254,7 @@ a {
 
 
 /* =========================================
-   4. MY BIODATA  PAGE
+   4. MY BIODATA PAGE
 ========================================= */
 
 .biodata-page {
@@ -697,7 +703,6 @@ a {
 /* =========================================
    9. WEEKLY TIMETABLE
 ========================================= */
-/* WEEKLY TIMETABLE */
 
 .timetable-section {
     padding: 50px 8%;
@@ -769,6 +774,8 @@ a {
         font-size: 24px;
     }
 }
+
+
 /* =========================================
    10. BACK TO TOP
 ========================================= */
@@ -838,13 +845,21 @@ a {
     }
 
     .home-image {
-        width: 280px;
-        height: 280px;
+        width: 350px;
+        height: 350px;
+        min-width: 0;
+    }
+
+    .home-image img {
+        width: 145%;
+        height: 145%;
     }
 
     .image-decoration {
-        width: 235px;
-        height: 235px;
+        width: 270px;
+        height: 270px;
+        border-radius: 42% 58% 63% 37% / 45% 38% 62% 55%;
+        transform: rotate(-10deg);
     }
 
     .about-menu {
@@ -898,13 +913,21 @@ a {
     }
 
     .home-image {
-        width: 240px;
-        height: 240px;
+        width: 280px;
+        height: 280px;
+        min-width: 0;
+    }
+
+    .home-image img {
+        width: 145%;
+        height: 145%;
     }
 
     .image-decoration {
-        width: 200px;
-        height: 200px;
+        width: 220px;
+        height: 220px;
+        border-radius: 42% 58% 63% 37% / 45% 38% 62% 55%;
+        transform: rotate(-10deg);
     }
 
     .social-links {
@@ -968,17 +991,14 @@ a {
 }
 
 
-
 /* =====================================
-   PORTFOLIO PAGE
+   13. PORTFOLIO PAGE
 ===================================== */
 
 .portfolio-page {
     min-height: 100vh;
     color: white;
 }
-
-/* MAIN CONTAINER */
 
 .portfolio-container {
     max-width: 1100px;
@@ -987,8 +1007,6 @@ a {
     color: white;
     text-align: center;
 }
-
-/* MAIN TITLE */
 
 .portfolio-container h1 {
     font-size: 48px;
@@ -1015,8 +1033,6 @@ a {
     margin: 15px auto 45px;
 }
 
-/* SECTION TITLE */
-
 .portfolio-container > h2 {
     font-size: 25px;
     margin: 45px 0 25px;
@@ -1024,16 +1040,12 @@ a {
     color: white;
 }
 
-/* PROJECT GRID */
-
 .project-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
     text-align: left;
 }
-
-/* PROJECT CARD */
 
 .project-card {
     background: #302044;
@@ -1056,8 +1068,6 @@ a {
     object-fit: cover;
     display: block;
 }
-
-/* PROJECT INFORMATION */
 
 .project-info {
     padding: 22px;
@@ -1084,9 +1094,7 @@ a {
 }
 
 
-/* =====================================
-   PROJECT POPUP
-===================================== */
+/* PROJECT POPUP */
 
 .project-modal {
     display: none;
@@ -1112,8 +1120,6 @@ a {
     text-align: left;
 }
 
-/* CLOSE BUTTON */
-
 .modal-close {
     position: sticky;
     top: 0;
@@ -1133,8 +1139,6 @@ a {
 .modal-close:hover {
     transform: rotate(90deg);
 }
-
-/* POPUP TEXT */
 
 .modal-category {
     color: var(--pink, #EBAAC7);
@@ -1161,9 +1165,7 @@ a {
 }
 
 
-/* =====================================
-   RENDER IMAGE GALLERY
-===================================== */
+/* RENDER IMAGE GALLERY */
 
 .render-gallery {
     display: grid;
@@ -1208,9 +1210,7 @@ a {
 }
 
 
-/* =====================================
-   POPUP IMAGES AND VIDEO
-===================================== */
+/* POPUP IMAGES AND VIDEO */
 
 .modal-image,
 .modal-video {
@@ -1224,7 +1224,15 @@ a {
     background: #130c1d;
 }
 
-/* CODING DISPLAY */
+.UI-video {
+    display: block !important;
+    width: 260px !important;
+    max-width: 260px !important;
+    height: auto !important;
+    max-height: 380px !important;
+    object-fit: contain !important;
+    margin: 20px auto !important;
+}
 
 .modal-content pre {
     background: #130c1d;
@@ -1237,9 +1245,7 @@ a {
 }
 
 
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
+/* PORTFOLIO RESPONSIVE DESIGN */
 
 @media (max-width: 768px) {
 
@@ -1268,7 +1274,6 @@ a {
     }
 }
 
-
 @media (max-width: 520px) {
 
     .project-grid {
@@ -1291,8 +1296,6 @@ a {
         font-size: 26px;
     }
 
-    /* RENDER GALLERY ON SMALL SCREENS */
-
     .render-gallery {
         grid-template-columns: 1fr;
         gap: 22px;
@@ -1301,12 +1304,11 @@ a {
     .render-figure img {
         height: 220px;
     }
-
 }
 
 
 /* =====================================
-   VIDEO PAGE
+   14. VIDEO PAGE
 ===================================== */
 
 .video-page {
@@ -1327,11 +1329,11 @@ a {
 }
 
 .video-container h1 span {
-    color: var(--pink, #EBAAC7);
+    color: var(--pink);
 }
 
 .video-container .welcome-text {
-    color: var(--pink, #EBAAC7);
+    color: var(--pink);
     font-size: 13px;
     letter-spacing: 3px;
     font-weight: 600;
@@ -1345,17 +1347,20 @@ a {
     margin: 15px auto 45px;
 }
 
-/* VIDEO GRID */
+/* VIDEO SUSUN SATU PER SATU */
 
 .video-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 650px);
-    justify-content: center;
-    gap: 25px;
-    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
 }
 
 .video-card {
+    width: 100%;
+    max-width: 600px;
+    min-width: 0;
     background: #302044;
     border: 1px solid #60416e;
     border-radius: 18px;
@@ -1365,20 +1370,23 @@ a {
 
 .video-card:hover {
     transform: translateY(-7px);
-    border-color: var(--pink, #EBAAC7);
+    border-color: var(--pink);
     box-shadow: 0 12px 30px rgba(0,0,0,0.3);
 }
 
+.video-card iframe,
 .video-card video {
     width: 100%;
     aspect-ratio: 16 / 9;
     display: block;
     background: #130c1d;
     object-fit: cover;
+    border: none;
 }
 
 .video-info {
     padding: 22px;
+    text-align: left;
 }
 
 .video-info h3 {
@@ -1393,16 +1401,8 @@ a {
     line-height: 1.6;
 }
 
-.video-card iframe {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border: none;
-    display: block;
-}
-
-/* RESPONSIVE */
-
 @media (max-width: 650px) {
+
     .video-container {
         padding: 75px 6% 60px;
     }
@@ -1412,22 +1412,24 @@ a {
     }
 
     .video-grid {
-        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .video-card {
+        max-width: 100%;
     }
 }
 
 
-/* ============================= */
-/* COMMENTS PAGE */
-/* ============================= */
+/* =====================================
+   15. COMMENTS PAGE
+===================================== */
 
 .comments-page {
     min-height: 100vh;
     padding: 75px 8% 60px;
     color: white;
 }
-
-/* Page Heading */
 
 .comments-heading {
     text-align: center;
@@ -1445,9 +1447,6 @@ a {
     font-size: 1rem;
 }
 
-
-/* Form Container */
-
 .comment-form-container {
     max-width: 750px;
     margin: 0 auto 65px;
@@ -1464,9 +1463,6 @@ a {
     font-size: 1.5rem;
     margin-bottom: 22px;
 }
-
-
-/* Form Fields */
 
 .form-group {
     margin-bottom: 20px;
@@ -1509,18 +1505,12 @@ a {
     min-height: 120px;
 }
 
-
-/* Privacy Note */
-
 .privacy-note {
     color: #cfc3d5;
     font-size: 0.85rem;
     line-height: 1.6;
     margin-bottom: 20px;
 }
-
-
-/* Submit Button */
 
 #submitComment {
     padding: 12px 28px;
@@ -1545,18 +1535,12 @@ a {
     transform: none;
 }
 
-
-/* Firebase Status */
-
 .firebase-status {
     margin-top: 15px;
     font-size: 0.85rem;
     color: #d8c8df;
     overflow-wrap: anywhere;
 }
-
-
-/* Public Comments */
 
 .public-comments {
     max-width: 850px;
@@ -1567,9 +1551,6 @@ a {
     color: #d5c9dc;
     margin-bottom: 25px;
 }
-
-
-/* Individual Comment */
 
 .comment-card {
     background: rgba(255, 255, 255, 0.08);
@@ -1607,9 +1588,6 @@ a {
     margin-bottom: 18px;
 }
 
-
-/* Emoji Reactions */
-
 .reaction-container {
     display: flex;
     align-items: center;
@@ -1641,18 +1619,12 @@ a {
     border-color: #EBAAC7;
 }
 
-
-/* Loading and Empty Messages */
-
 .loading-message,
 .empty-message {
     color: #d5c9dc;
     text-align: center;
     padding: 25px;
 }
-
-
-/* Mobile Responsive */
 
 @media (max-width: 768px) {
 
@@ -1672,5 +1644,4 @@ a {
         align-items: flex-start;
         flex-direction: column;
     }
-
 }
